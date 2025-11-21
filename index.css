@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.calculator-container{
+    width: 50vw;
+    margin: 30vh auto;
+    background-color: rgb(4, 159, 164);
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 2px 3px 8px 1px rgb(3, 85, 88);;
+}
+
+.operation-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+#operator-btn{
+    width: 80px;
+    border-radius: 50%;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    font-size: 2.5rem;
+    cursor: pointer;
+}
+
+#operator-btn:-ms-expand{
+   display: none;
+}
+
+#operator-btn option {
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+#num1, #num2 {
+    width: 40%;
+    flex-grow: 1;
+}
+
+#num1, #operator-btn, #num2, #result-btn, #result-input{
+    border-radius: 8px;
+    height: 80px;
+}
+
+input, input:focus, input:not(focus) {
+    font-size: 1.5rem;
+    padding-left: 20px;
+    text-overflow: hidden;
+    overflow: auto;
+}
+
+.result-container{
+    display: flex;
+    gap: 30px;
+}
+
+#result-btn{
+    width: 40%;
+    padding: 5px;
+    cursor: pointer;
+    background-color: rgb(138, 15, 138);
+    color: white;
+    font-size: 1.5rem;
+}
+
+#result-btn:hover{
+    background-color: rgb(118, 11, 118);
+}
+
+#result-input{
+    width: 100%;
+    flex-grow: 1;
+    background-color: white;
+}
+
+@media (max-width: 990px){
+
+    .calculator-container{
+        margin-top: 18vh;
+    }
+
+    .operation-container{
+        flex-direction: column;
+    }
+
+    #num1, #num2 {
+        width: 100%;
+    }
+
+    #operator-btn {
+        align-self: center;
+        width: 100%;
+    }
+
+    input, input:focus, input:not(focus) {
+        font-size: 1.2rem;
+    }
+    
+    
+    #num1, #operator-btn, #num2, #result-btn, #result-input{
+        height: 60px;
+    }
+
+    #result-btn {
+        font-size: 1.2rem;
+        width: 60%;
+    }
+    
+}
+
+@media (max-width: 600px) {
+
+    .result-container{
+        flex-direction: column;
+    }
+
+    #result-btn {
+        width: 100%;
+    }
+
+    input, input:focus, input:not(focus) {
+        padding-left: 6px;
+    }
+    
+}
